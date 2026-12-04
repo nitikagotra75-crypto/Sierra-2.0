@@ -94,7 +94,7 @@ Login returns 503	SIERRA_AUTH_SECRET missing or shorter than 16 characters.
 npm run doctor prints FAIL	Fix that line first; WARN is fine.
 Tests
 bash
-npm test      # 197 tests, 0 skipped on the last full run
+npm test     
 
 The full run uses real Redis, RabbitMQ, PostgreSQL (primary and replica) and MySQL (primary and binlog replica) plus Go and Python. Without them those tests are reported as skipped, never as passed. See TESTING_REPORT.md.
 
