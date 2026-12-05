@@ -65,8 +65,6 @@ For each project check: the Files tab shows your fields in the model, Verificati
 
 API
 
-Base URL http://localhost:5001.
-
 Method	Path	Purpose
 POST	/api/auth/register, /api/auth/login	Sierra account
 GET	/api/auth/me	Current user
